@@ -1,0 +1,6 @@
+export { default as IconWorkflow } from './IconWorkflow.vue'
+export { default as IconAI } from './IconAI.vue'
+export { default as IconCase } from './IconCase.vue'
+export { default as IconBenchmark } from './IconBenchmark.vue'
+export { default as IconTutorial } from './IconTutorial.vue'
+export { default as IconTools } from './IconTools.vue'
